@@ -1,0 +1,9 @@
+@prefix ex: <https://korea.org/relation/> .
+@prefix person: <https://korea.org/person> .
+
+<https://korea.org/person/01> ex:age "20" ;
+    ex:name "김사과" ;
+    ex:studies <https://korea.org/skill/python> .
+
+person:01 a ex:Developer .
+
